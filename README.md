@@ -1,8 +1,31 @@
 # skip
 
-Use this package when you have two values, need to keep one and throw the other away, and the types may be noncopyable or nonescapable. Start from `Skip<Kept, Dropped>`. It is a plain value with no parsing or coding in it. To skip input while parsing, use the Skip parser in parser. To skip a part while coding, use the Skip coder in coder. Both extend this type.
+Use this package when you have two values, need to keep one and throw the other away, and the types may be noncopyable or nonescapable.
+
+Class: atom.
+
+## Products
+
+- `Skip` (library)
+- `Skip Test Support` (library)
+
+## Platforms
+
+- macOS 27
+- iOS 27
+- tvOS 27
+- watchOS 27
+- visionOS 27
+
+## Interface
+
+### Skip
+
+- `Skip` (struct)
 
 ## Laws
 
-- Calling a `Skip<Kept, Dropped>` returns `kept` exactly as it was passed in. The value is not copied or rebuilt, so a borrowed view such as `Span<Int>` still sees the same storage.
-- `dropped` is destroyed before the call returns. Its deinitializer runs exactly once, and nothing about it is kept.
+- `Skip.Laws.destruction(_:dropping:destroyed:)`
+- `Skip.Laws.equality()`
+- `Skip.Laws.hashing()`
+- `Skip.Laws.retention(_:dropping:identical:)`

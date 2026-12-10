@@ -15,3 +15,9 @@ extension Skip where Kept: ~Copyable & ~Escapable, Dropped: ~Copyable & ~Escapab
         kept
     }
 }
+
+extension Skip: Swift::Sendable where Kept: ~Copyable & ~Escapable, Dropped: ~Copyable & ~Escapable {}
+
+extension Skip: Swift::Equatable where Kept: ~Copyable & ~Escapable, Dropped: ~Copyable & ~Escapable {}
+
+extension Skip: Swift::Hashable where Kept: ~Copyable & ~Escapable, Dropped: ~Copyable & ~Escapable {}
