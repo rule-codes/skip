@@ -4,6 +4,14 @@ Use this package when you have two values, need to keep one and throw the other 
 
 Class: atom.
 
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/skip", branch: "main")`
+- `.product(name: "Skip", package: "skip")`
+- `.product(name: "Skip Test Support", package: "skip")`
+
 ## Products
 
 - `Skip` (library)
@@ -22,6 +30,10 @@ Class: atom.
 ### Skip
 
 - `Skip` (struct)
+
+### Skip_Test_Support
+
+- `Skip.Laws` (enum)
 
 ## Laws
 
