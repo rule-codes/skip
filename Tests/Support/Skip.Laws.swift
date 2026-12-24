@@ -2,7 +2,6 @@ public import Skip
 
 extension Skip where Kept: ~Copyable & ~Escapable, Dropped: ~Copyable & ~Escapable {
 
-    @frozen
     public enum Laws {}
 }
 
