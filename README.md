@@ -12,6 +12,8 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 - `.product(name: "Skip", package: "skip")`
 - `.product(name: "Skip Test Support", package: "skip")`
 
+SwiftPM knows a package by the last part of its address, so an app that takes this package, directly or through another, and also wants skiptools/skip must take skiptools/skip as a copy or fork under another name.
+
 ## Products
 
 - `Skip` (library)
